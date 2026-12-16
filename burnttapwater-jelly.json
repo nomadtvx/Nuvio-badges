@@ -10,13 +10,6 @@
     {
       "borderColor": "#000000",
       "color": "#000000",
-      "id": "gms",
-      "isExpanded": true,
-      "name": "Media Source"
-    },
-    {
-      "borderColor": "#000000",
-      "color": "#000000",
       "id": "gr",
       "isExpanded": true,
       "name": "Resolution"
